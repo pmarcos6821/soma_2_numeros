@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Soma_2_numeros/1.0.0": {
+        "runtime": {
+          "Soma_2_numeros.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Soma_2_numeros/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
